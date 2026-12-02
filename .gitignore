@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pt
+*.ncnn/
+python/calibration.json
+python/preview.png
+firmware/test/test_protocol
+firmware/test/*.exe
+.DS_Store
+.vscode/
