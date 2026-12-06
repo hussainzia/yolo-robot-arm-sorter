@@ -9,3 +9,9 @@ firmware/test/test_protocol
 firmware/test/*.exe
 .DS_Store
 .vscode/
+
+# Secrets: never commit
+.env
+secrets.h
+*.pem
+*.key
