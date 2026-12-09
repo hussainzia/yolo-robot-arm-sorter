@@ -3,7 +3,7 @@ matplotlib>=3.7
 pillow>=10.0
 pyserial>=3.5
 opencv-python>=4.8
-ultralytics>=8.3
+ultralytics>=8.4.228
 pytest>=7.0
 # optional, only to rebuild the CAD model:
 # cadquery>=2.4
